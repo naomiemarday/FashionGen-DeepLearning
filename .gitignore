@@ -195,8 +195,6 @@ data/
 *.csv
 *.xlsx
 
-notebooks/
-*.ipynb
 
 # PyPI configuration file
 .pypirc
